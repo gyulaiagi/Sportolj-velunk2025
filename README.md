@@ -1,9 +1,16 @@
-# Sportolj velünk – WordPress weboldal
+# Sportolj velünk – Honlap-Projektbemutató
 A sportoljvelunk.22web.org weboldal egy olyan online platform, amely a sport és egészséges életmód 
 iránt érdeklődők számára kínál széleskörű információkat, tippeket, valamint programokat. 
 Célja, hogy motiválja a látogatókat a rendszeres testmozgásra és segítse őket abban, 
 hogy aktívabb életet éljenek, miközben támogató közösséget kínál számukra.
 
+# Az oldal készítői: 
+- ***Gyulai Ágnes:*** _Menük, logó elkészítése, képek, szövegek, táblázatok stb. elhelyezése és formázása_
+- ***Balogh Zoltánné:*** _Menük, naptár, hozzászólás stb. elhelyezése, szövegek, betűk formázása_
+- ***Tolcsvai Péter:*** _Sablon kiválasztása, szerkesztések javítása, bővítés_ 
+  
+  _A tartalmi szerkezetben, ötletelésben mindhárman részt vettünk._
+   
 ## A weboldalunk célja
 A weboldalunk elsődleges célja, hogy bemutassa a sportolás különböző aspektusait, 
 valamint hogy összekapcsolja azokat az embereket, akik szeretnék magukat fizikailag 
@@ -37,4 +44,4 @@ céljaik elérésében.
 Összességében a sportoljvelunk.22web.org weboldal nemcsak egy információs központ, hanem egy támogató 
 közösség is, amely összeköti azokat, akik hisznek a sport és az aktív életmód erejében. A 
 felhasználók itt nemcsak a legfrissebb sporthíreket találják meg, hanem egy olyan helyet is, 
-ahol inspirációt és motivációt meríthetnek a mindennapi edzéseikhez és életmódjukhoz
+ahol inspirációt és motivációt meríthetnek a mindennapi edzéseikhez és életmódjukhoz.
